@@ -17,14 +17,13 @@ Everything that changes stands together near the end of `index.html`:
 - `LINKS`: addresses of the channels. An empty address hides the entry
 - `NEWSLETTER`: address of the email sign-up form, once there is one
 - `FILM` and `QUESTIONS`: the interview on the front page and the times of its questions
-- `CLIPS`: the Shorts. A clip appears as soon as its YouTube ID is entered
+- `CLIPS`: the Shorts. A clip appears as soon as its YouTube ID is entered, or from the date behind it, if there is one
 - `PROGS`: the six programmes
 
-## Before the site is announced
+## Still open
 
-1. Delete the line with `noindex` in the head and the note at the top (`<div id="draft">`).
-2. Add a postal address under Publisher.
+- A postal address under Publisher
 
 ## Own domain
 
-Settings, Pages, Custom domain. Afterwards change the address in the lines that begin with `og:`.
+Settings, Pages, Custom domain. Afterwards replace `https://qeranata.github.io` by the new address everywhere in `index.html`.
