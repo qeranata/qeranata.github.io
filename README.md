@@ -1,6 +1,6 @@
 # Qeranata website
 
-The site of Qeranata (ቀራናታ): https://qeranata.github.io
+The site of Qeranata (ቀራናታ): https://qeranata.com
 
 Plain HTML, CSS and a little JavaScript in one file. No framework, no build step, no cookies, no trackers. To look at it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
 
@@ -24,6 +24,11 @@ Everything that changes stands together near the end of `index.html`:
 
 - A postal address under Publisher
 
-## Own domain
+## Domain
 
-Settings, Pages, Custom domain. Afterwards replace `https://qeranata.github.io` by the new address everywhere in `index.html`.
+qeranata.com is registered at Spaceship. The entries there, under Advanced DNS:
+
+- four A records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+- one CNAME record for `www`: `qeranata.github.io`
+
+On GitHub the domain is set under Settings, Pages, Custom domain. GitHub keeps it in the file `CNAME` in this folder, so that file has to stay.
